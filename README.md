@@ -2,7 +2,7 @@
 
 A FastAPI backend that generates personalized learning roadmaps, recommends
 projects, and answers roadmap-grounded questions through a Retrieval-Augmented
-Generation (RAG) chat endpoint — powered by the **Grok (xAI) API**.
+Generation (RAG) chat endpoint — powered by the ** https://console.groq.com/keys **
 
 ## Endpoints
 
