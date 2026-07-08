@@ -230,4 +230,4 @@ was reviewed and run/tested locally (`pytest`) before being included.
 
 ## Approximate Time Spent
 
-~2–3 hours (architecture + implementation + tests + README).
+~6-8 hours (architecture + implementation + tests + README).
